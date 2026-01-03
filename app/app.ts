@@ -1,14 +1,15 @@
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { DashboardComponent } from './components/dashboard/dashboard';
-import { Manage } from './components/manage/manage';
+import { RouterLink } from '@angular/router';
+import { RouterOutlet } from '@angular/router';
+
 
 @Component({
 selector: 'app-root',
 imports: [
 FormsModule,
-DashboardComponent,
-Manage
+RouterLink,
+RouterOutlet
 ],
 templateUrl: './app.html',
 styleUrls: ['./app.css']

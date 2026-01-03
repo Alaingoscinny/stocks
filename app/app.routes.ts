@@ -1,3 +1,13 @@
-import { Routes } from '@angular/router';
+import { Routes, RouterModule } from '@angular/router';
 
-export const routes: Routes = [];
+import { DashboardComponent } from './components/dashboard/dashboard';
+import { Manage } from './components/manage/manage';
+
+
+export const routes: Routes = [
+    { path: '', component: DashboardComponent },
+    { path: 'manage', component: Manage },
+    { path: '**', redirectTo: '' }
+];
+
+
